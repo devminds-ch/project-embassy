@@ -12,7 +12,7 @@ smart-leds = "0.4.0"
 thiserror = { version = "2.0.4", default-features = false }
 
 [target.'cfg(target_os = "none")'.dependencies]
-embassy-sync = { version = "0.8.0", features = ["defmt"] }
+embassy-sync = { version = "0.9.0", features = ["defmt"] }
 embassy-executor = { version = "0.10.0", features = ["platform-cortex-m", "executor-thread", "executor-interrupt", "defmt"] }
 embassy-futures = "0.1.2"
 embassy-time = { version = "0.5.1", features = ["defmt", "defmt-timestamp-uptime"] }
